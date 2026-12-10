@@ -1,0 +1,15 @@
+C:\Users\vitek\source\repos\4lab\4lab\bin\Debug\net10.0\4lab.exe
+C:\Users\vitek\source\repos\4lab\4lab\bin\Debug\net10.0\4lab.deps.json
+C:\Users\vitek\source\repos\4lab\4lab\bin\Debug\net10.0\4lab.runtimeconfig.json
+C:\Users\vitek\source\repos\4lab\4lab\bin\Debug\net10.0\4lab.dll
+C:\Users\vitek\source\repos\4lab\4lab\bin\Debug\net10.0\4lab.pdb
+C:\Users\vitek\source\repos\4lab\4lab\obj\Debug\net10.0\4lab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vitek\source\repos\4lab\4lab\obj\Debug\net10.0\4lab.AssemblyInfoInputs.cache
+C:\Users\vitek\source\repos\4lab\4lab\obj\Debug\net10.0\4lab.AssemblyInfo.cs
+C:\Users\vitek\source\repos\4lab\4lab\obj\Debug\net10.0\4lab.csproj.CoreCompileInputs.cache
+C:\Users\vitek\source\repos\4lab\4lab\obj\Debug\net10.0\4lab.dll
+C:\Users\vitek\source\repos\4lab\4lab\obj\Debug\net10.0\refint\4lab.dll
+C:\Users\vitek\source\repos\4lab\4lab\obj\Debug\net10.0\4lab.pdb
+C:\Users\vitek\source\repos\4lab\4lab\obj\Debug\net10.0\4lab.genruntimeconfig.cache
+C:\Users\vitek\source\repos\4lab\4lab\obj\Debug\net10.0\ref\4lab.dll
+C:\Users\vitek\source\repos\4lab\4lab\obj\Debug\net10.0\4lab.csproj.Up2Date

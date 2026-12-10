@@ -1,0 +1,4 @@
+C:\Users\vitek\source\repos\4lab\4lab\obj\Release\net10.0\4lab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vitek\source\repos\4lab\4lab\obj\Release\net10.0\4lab.AssemblyInfoInputs.cache
+C:\Users\vitek\source\repos\4lab\4lab\obj\Release\net10.0\4lab.AssemblyInfo.cs
+C:\Users\vitek\source\repos\4lab\4lab\obj\Release\net10.0\4lab.csproj.CoreCompileInputs.cache

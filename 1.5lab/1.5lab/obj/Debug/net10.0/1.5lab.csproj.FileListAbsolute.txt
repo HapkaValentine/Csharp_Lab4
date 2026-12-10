@@ -1,0 +1,15 @@
+C:\Users\vitek\source\repos\1.5lab\1.5lab\obj\Debug\net10.0\1.5lab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vitek\source\repos\1.5lab\1.5lab\obj\Debug\net10.0\1.5lab.AssemblyInfoInputs.cache
+C:\Users\vitek\source\repos\1.5lab\1.5lab\obj\Debug\net10.0\1.5lab.AssemblyInfo.cs
+C:\Users\vitek\source\repos\1.5lab\1.5lab\obj\Debug\net10.0\1.5lab.csproj.CoreCompileInputs.cache
+C:\Users\vitek\source\repos\1.5lab\1.5lab\bin\Debug\net10.0\1.5lab.exe
+C:\Users\vitek\source\repos\1.5lab\1.5lab\bin\Debug\net10.0\1.5lab.deps.json
+C:\Users\vitek\source\repos\1.5lab\1.5lab\bin\Debug\net10.0\1.5lab.runtimeconfig.json
+C:\Users\vitek\source\repos\1.5lab\1.5lab\bin\Debug\net10.0\1.5lab.dll
+C:\Users\vitek\source\repos\1.5lab\1.5lab\bin\Debug\net10.0\1.5lab.pdb
+C:\Users\vitek\source\repos\1.5lab\1.5lab\obj\Debug\net10.0\1.5lab.dll
+C:\Users\vitek\source\repos\1.5lab\1.5lab\obj\Debug\net10.0\refint\1.5lab.dll
+C:\Users\vitek\source\repos\1.5lab\1.5lab\obj\Debug\net10.0\1.5lab.pdb
+C:\Users\vitek\source\repos\1.5lab\1.5lab\obj\Debug\net10.0\1.5lab.genruntimeconfig.cache
+C:\Users\vitek\source\repos\1.5lab\1.5lab\obj\Debug\net10.0\ref\1.5lab.dll
+C:\Users\vitek\source\repos\1.5lab\1.5lab\obj\Debug\net10.0\1.5lab.csproj.Up2Date
